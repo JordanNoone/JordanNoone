@@ -2,8 +2,6 @@
 
 ---
 
-<a href="https://www.jdnoone.com/"><img align="right" width="44%" hspace="8" src="https://www.jdnoone.com/headshot.jpg" alt="Jordan Noone"></a>
-
 Jordan Noone is an entrepreneur and investor. He co-founded Embedded Ventures and Zoo, and founded Relativity Space.
 
 He invests as a General Partner at Embedded Ventures, an early-stage venture capital firm investing in deep tech. He is co-CEO of portfolio company Zoo, the world's only company that develops full-stack generative AI hardware design tools.
